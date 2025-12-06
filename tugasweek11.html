@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya - Week 11</title>
+    <style>
+        * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+        }
+
+        body {
+        background: #f7f4f4;
+        color: #333;
+        line-height: 1.7;
+        scroll-behavior: smooth;
+        }
+
+        h2, h3 {
+        color: #5a0a0a; /* Maroon tua */
+        }
+
+        .highlight {
+        color: #b30000;
+        font-weight: bold;
+        }
+
+        header {
+        background: #5a0a0a; 
+        position: fixed;
+        top: 0;
+        width: 100%;
+        z-index: 1000;
+        box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+        }
+
+        nav {
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+        padding: 1rem;
+        }
+
+        nav a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+        transition: 0.3s;
+        }
+
+        nav a:hover {
+        color: #f2c2c2;
+        transform: scale(1.05);
+        }
+
+        section {
+        padding: 6rem 2rem 3rem;
+        max-width: 900px;
+        margin: auto;
+        }
+
+        section#beranda img {
+        border-radius: 12px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        figure {
+        text-align: center;
+        margin: 1.5rem auto;
+        }
+
+        figcaption {
+        margin-top: 0.5rem;
+        font-style: italic;
+        color: #5a0a0a;
+        }
+
+        ul, ol {
+        margin-left: 1.5rem;
+        }
+
+        li {
+        margin-bottom: 0.5rem;
+        }
+
+
+        form {
+        display: flex;
+        flex-direction: column;
+        gap: 0.7rem;
+        }
+
+        input, textarea {
+        padding: 0.7rem;
+        border: 2px solid #5a0a0a;
+        border-radius: 8px;
+        outline: none;
+        font-size: 1rem;
+        }
+
+        input:focus, textarea:focus {
+        border-color: #b30000;
+        }
+
+        button {
+        background: #5a0a0a;
+        color: white;
+        padding: 0.8rem;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+        }
+
+        button:hover {
+        background: #7a0c0c;
+        transform: scale(1.03);
+        }
+
+        fieldset {
+        border: 2px solid #5a0a0a;
+        padding: 1.5rem;
+        border-radius: 12px;
+        margin: 2rem 0;
+        }
+
+        legend {
+        padding: 0 10px;
+        font-weight: bold;
+        color: #5a0a0a;
+        }
+
+
+        article {
+        background: #ffffff;
+        border-left: 5px solid #5a0a0a;
+        padding: 1rem 1.5rem;
+        margin: 1.5rem 0;
+        border-radius: 10px;
+        box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        }
+
+        aside {
+        background: #fff4f4;
+        padding: 1.2rem;
+        border-left: 5px solid #b30000;
+        border-radius: 10px;
+        margin-top: 1.5rem;
+        }
+
+
+        footer {
+        background: #5a0a0a;
+        color: #fff;
+        text-align: center;
+        padding: 1.5rem;
+        margin-top: 2rem;
+        }
+
+        footer p {
+        margin-bottom: 0.4rem;
+        }
+
+        @media (max-width: 600px) {
+        nav {
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        section {
+            padding: 5rem 1.2rem 3rem;
+        }
+
+        article, aside {
+            padding: 1rem;
+        }
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+      <nav aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="beranda">
+        <h2>Selamat Datang di Portfolio Saya</h2>
+        <p>
+          Halo! Saya <span class="highlight">Aan Mardiah</span>, seorang mahasiswa
+          Sistem Informasi angkatan 2024 yang aktif dalam dunia organisasi dan
+          kepanitiaan. Saya memiliki ketertarikan besar dalam
+          <strong>manajemen acara</strong> dan <strong>pengelolaan keuangan
+            organisasi</strong>.
+        </p>
+        <p>
+         Dengan perpaduan antara <em>tanggung jawab</em>, <em>manajemen waktu</em>,
+         serta kemampuan bekerja sama dalam tim, saya selalu berkomitmen untuk
+         memberikan hasil terbaik dalam setiap kegiatan yang saya jalani. Saya percaya
+         bahwa pengalaman organisasi dapat membentuk karakter dan kemampuan profesional
+         untuk masa depan.
+        </p>
+
+        <figure>
+          <img
+            src="C:\Users\USER\Downloads\WhatsApp Image 2025-12-06 at 17.43.11_e3625542.jpg"
+            alt="Foto profil Aan Mardiah"
+            width="300"
+          />
+          <figcaption>Aan Mardiah – Organizational Finance & Event Management</figcaption>
+        </figure>
+
+       <h3>Keahlian Teknis</h3>
+        <ul>
+        <li>
+            <span class="highlight">Pengelolaan Dokumen</span> – Google Docs (GDocs),
+            Google Sheets, dan Google Slides untuk kebutuhan laporan dan administrasi.
+        </li>
+        <li>
+            <strong>Manajemen Keuangan Organisasi</strong> – pencatatan dana,
+            penyusunan laporan keuangan, dan pengelolaan anggaran kegiatan.
+        </li>
+        <li>
+            <em>Organizational Tools</em> – penggunaan alat digital untuk koordinasi
+            kepanitiaan dan pengaturan tugas.
+        </li>
+        <li>
+            Soft Skills – Manajemen Waktu, Kepemimpinan, Tanggung Jawab, dan Kerja Tim.
+        </li>
+        </ul>
+
+
+        <h3>Pencapaian</h3>
+        <ol>
+          <li>🏆 Menjadi Staff of The Month dibulan November (hehe) </li>
+          <li>📱 Membuat 2 project web tugas Mata Kuliah Pemrograman Lanjut</li>
+        </ol>
+      </section>
+
+      <section id="tentang">
+        <h2>Tentang Saya</h2>
+        <p>
+          Saya adalah seorang mahasiswa <strong>Sistem Informasi</strong> yang aktif
+          dalam dunia organisasi dan kepanitiaan. Pengalaman saya sebagai bendahara di
+          berbagai kegiatan membuat saya terlatih dalam mengelola dana, menyusun
+          laporan keuangan, serta bekerja sama dalam tim secara efektif.
+        </p>
+
+        <h3>🎓 Pendidikan</h3>
+        <p>
+          <strong>Institut Teknologi Kalimantan</strong> - Sistem Informasi (2024 -
+          Sekarang)<br />
+          IPK: 3.20/4.00 | Expected Graduation: 2028<br />
+        </p>
+
+        <h3>🏆 Pengalaman Organisasi</h3>
+        <ul>
+        <li>
+            <strong>Bendahara – PMR SMAN 3 PPU (2022–2023):</strong>
+            Mengelola pemasukan dan pengeluaran dana, membuat laporan keuangan
+            berkala, serta mendukung jalannya kegiatan sosial sekolah.
+        </li>
+
+        <li>
+            <strong>Bendahara – Acara INSPIRE Sistem Informasi ITK (2024):</strong>
+            Bertanggung jawab atas pengelolaan anggaran acara, pencatatan transaksi,
+            serta koordinasi keuangan bersama panitia lainnya.
+        </li>
+
+        <li>
+            <strong>Staff Public Relation – INSPACE (2024):</strong>
+            Mengelola komunikasi publik, menyusun informasi kegiatan, serta membantu
+            publikasi dan koordinasi dengan peserta maupun pihak terkait.
+        </li>
+
+        <li>
+            <strong>Staff Departemen Internal Affairs – HMSI ITK (2024):</strong>
+            Mendukung kegiatan internal himpunan, menjaga hubungan antaranggota,
+            serta berkontribusi dalam pengelolaan administrasi dan internal event.
+        </li>
+        </ul>
+
+        <h3>🎯 Filosofi Kerja</h3>
+        <p>
+        "<em>Organisasi bukan hanya tempat berkegiatan, tetapi ruang untuk belajar
+        leadership, tanggung jawab, dan kerja sama.</em>" — Saya selalu berusaha
+        memberi kontribusi terbaik pada setiap peran yang saya jalani.
+        </p>
+
+
+        <h3>🚀 Hobi</h3>
+        <p>
+          Akhir-akhir ini saya suka nonton film disney
+        </p>
+      </section>
+
+      <section id="kontak">
+        <h2>Mari Terhubung</h2>
+        <p>
+          Kalau ada info Zootopia 2 udah ada di Disney+ Hotstar, kabarin saya ya!
+        </p>
+
+        <h3>📞 Informasi Kontak</h3>
+        <ul>
+          <li><strong>📧 Email:</strong> 10241001@student.itk.ac.id</li>
+          <li><strong>🐙 GitHub:</strong> github.com/aanmardiah2306j</li>
+          <li><strong>📍 Location:</strong> Balikpapan - Karang Joang, Indonesia</li>
+        </ul>
+
+        <h3>⏰ Availability</h3>
+        <p>Saat ini saya dan tentunya bersama dengan teman-teman saya <span class="highlight">OPEN</span> untuk:</p>
+        <ul>
+          <li>✅ Nonton Zootopia 2</li>
+          <li>✅ Menemani membeli Dimsum Oyum dan juga Helmie</li>
+        </ul>
+
+        <fieldset>
+          <legend>✉️ Kirim Pesan</legend>
+          <form>
+            <label for="nama">Nama Lengkap</label>
+            <input
+              id="nama"
+              name="nama"
+              type="text"
+              placeholder="b4hl1l"
+              required
+            />
+
+            <label for="email">Email Address</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="b4hl1l@email.com"
+              required
+            />
+
+            <label for="subject">Subjek</label>
+            <input
+              id="subject"
+              name="subject"
+              type="text"
+              placeholder="Kolaborasi Project / Pertanyaan / Lainnya"
+              required
+            />
+
+            <label for="pesan">Pesan</label>
+            <input
+              id="pesan"
+              name="pesan"
+              type="text"
+              placeholder="Tulis pesan Anda di sini..."
+              required
+            />
+
+            <button type="submit">Kirim Pesan</button>
+          </form>
+        </fieldset>
+
+        <p
+          style="
+            text-align: center;
+            margin-top: 2rem;
+            font-style: italic;
+            color: #b8960f;
+          "
+        >
+        </p>
+      </section>
+
+     <section id="portfolio">
+    <h2>Portfolio Project</h2>
+    <p>
+        Berikut adalah beberapa project yang telah saya kerjakan. Semua project ini
+        menggunakan teknologi dasar seperti HTML, CSS, dan PHP untuk membangun
+        website yang informatif dan mudah digunakan.
+    </p>
+
+    <article>
+        <h3>🐾 Pet Hotel Gratis – Website Penitipan Hewan</h3>
+        <p>
+        Tech Stack: HTML, CSS, PHP | Completed: 2024
+        </p>
+        <p>
+        Website informasi untuk layanan penitipan hewan secara gratis. Pengguna
+        dapat melihat detail layanan, lokasi, dan prosedur penitipan. Project ini
+        bertujuan membantu pemilik hewan menemukan tempat penitipan tanpa biaya.
+        Dibuat dengan struktur yang sederhana dan mudah diakses.
+        </p>
+    </article>
+
+    <article>
+        <h3>🧴 Toko Skincare Balikpapan – Website Informasi Produk</h3>
+        <p>
+        Tech Stack: HTML, CSS, PHP | Completed: 2024
+        </p>
+        <p>
+        Website yang berisi informasi berbagai toko skincare di Balikpapan.
+        Menyediakan daftar toko, jenis produk yang dijual, serta alamat dan
+        informasi penting lainnya. Dibangun menggunakan HTML, CSS, dan PHP dasar,
+        sehingga ringan dan mudah dioperasikan.
+        </p>
+    </article>
+    </section>
+
+
+
+        <fieldset>
+          <legend>💌 Tertarik Berkolaborasi?</legend>
+          <form>
+            <label for="nama-project">Nama Anda</label>
+            <input
+              id="nama-project"
+              name="nama"
+              type="text"
+              placeholder="Nama lengkap"
+              required
+            />
+
+            <label for="email-project">Email</label>
+            <input
+              id="email-project"
+              name="email"
+              type="email"
+              placeholder="email@example.com"
+              required
+            />
+
+            <button type="submit">Diskusi Project</button>
+          </form>
+        </fieldset>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Aan Mardiah. All Rights Reserved.</p>
+      <p>Dibuat dengan ❤️ menggunakan HTML5 & CSS3 | Designed for Excellence</p>
+      <p style="margin-top: 0.5rem; font-size: 0.85rem">
+        "Code with passion, design with purpose."
+      </p>
+    </footer>
+  </body>
+</html>
